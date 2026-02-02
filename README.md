@@ -1,4 +1,4 @@
-# React JS Boilerplate
+# React JS Boilerplate with Supabase
 
 ## Relevant Folders to consider
 
